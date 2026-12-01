@@ -1,6 +1,6 @@
 ---
 name: 1688ggf-seo
-description: 維護極簡風1688ggf.com.tw的SEO文章、設計作品表單草稿、公司與建案關聯、設計師專訪及Elementor共用樣式。支援Mandy／Angella上稿模式、H2/H3、FAQ/schema、區域標籤、Rank Math欄位保護、圖片圖庫、作品卡片輪播與瀏覽數。
+description: 維護極簡風1688ggf.com.tw的SEO文章、設計作品表單草稿、公司與建案關聯、設計師專訪及Elementor共用樣式。支援Mandy／Angella上稿模式、H2/H3、FAQ/schema、區域標籤、Rank Math欄位保護、圖片圖庫、作品卡片輪播、瀏覽數及本技能Git同步提醒。
 ---
 
 # 1688ggf SEO
@@ -17,6 +17,15 @@ description: 維護極簡風1688ggf.com.tw的SEO文章、設計作品表單草�
 - 設計師專訪：[designer-interviews.md](references/designer-interviews.md)。
 - Mandy社群草稿：[social-drafts.md](references/social-drafts.md)，不套到網站一般文章。
 - 各情境的參考須完整讀完才進行該情境寫入；不要求載入無關模式或另外安裝Mandy副本。只改技能不代表獲准改網站。
+
+## 技能 Git 協作與變更提醒
+
+- 本技能共用儲存庫為 `https://github.com/orcabiz-seo/1688ggf-seo`，SSH origin為 `git@github.com:orcabiz-seo/1688ggf-seo.git`，共用主分支為 `main`。
+- 每次使用本技能工作前後，於實際技能目錄（解析共用連結）唯讀檢查Git狀態，辨識未提交修改與未推送commit；不要在WordPress專案或上層技能集合儲存庫誤操作。有異動才主動提醒，沒有異動不重複打擾。
+- 先完整讀取 [git-collaboration.md](references/git-collaboration.md)，依其中規則記錄原有修改、判讀本機／遠端差異、提供commit／push提示；沒有執行遠端刷新就不宣稱已確認GitHub最新版本。
+- 使用者要求「記下／更新技能」時，更新相應規則後檢查並提醒是否commit／push；只改網站內容不等於技能檔案已改動，也不為製造Git異動自行新增規則。
+- 預設只自動檢查與提示，不自動commit、push、pull、合併或改分支。當次明確授權才執行指定步驟，完成後回報commit、遠端分支與驗證結果；不承接先前已完成任務的推送授權。
+- 提醒只在助理實際使用此技能期間發生，不代表已安裝背景監控、排程或自動同步，也不保證其他同仁已下載最新版；其他電腦需先取得此版本。
 
 ## 依賴技能
 

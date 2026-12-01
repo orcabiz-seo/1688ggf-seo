@@ -1,4 +1,4 @@
 interface:
   display_name: "1688ggf SEO"
   short_description: "依已確認的共用規則管理極簡風 SEO、草稿、ACF 與共用卡片"
-  default_prompt: "Use $1688ggf-seo to prepare or optimize 1688ggf content with the confirmed shared rules and any explicitly selected personal additions, preserve protected fields, and verify the result."
+  default_prompt: "Use $1688ggf-seo to prepare or optimize 1688ggf content with the confirmed shared workflow rules applicable to the content type, preserve protected fields, and verify the result."

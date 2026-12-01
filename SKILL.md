@@ -1,22 +1,22 @@
 ---
 name: 1688ggf-seo
-description: 維護極簡風1688ggf.com.tw的SEO文章、設計作品表單草稿、公司與建案關聯、設計師專訪及Elementor共用樣式。整合Mandy／Angela共用規則與個人附加流程、H2/H3、FAQ/schema、區域標籤、Rank Math欄位保護、圖片圖庫、作品卡片輪播、瀏覽數及本技能Git同步提醒。
+description: 維護極簡風1688ggf.com.tw的SEO文章、設計作品表單草稿、公司與建案關聯、設計師專訪及Elementor共用樣式。採用已統一的工作流程、H2/H3、FAQ/schema、區域標籤、Rank Math欄位保護、圖片圖庫、作品卡片輪播、瀏覽數及本技能Git同步提醒。
 ---
 
 # 1688ggf SEO
 
-## 工作模式與讀取入口
+## 共用工作流程與讀取入口
 
-本技能合併本機基底、Mandy與Angela兩份員工版。2026-12-01使用者逐項確認十項共用規則：六項採Mandy、四項採Angela，不再依操作者切換；未列出的個人附加流程保留原適用範圍。
+本技能合併本機基底、Mandy與Angela兩份員工版，2026-12-01已依使用者兩批選擇統一二十三項規則。人名僅記錄來源，不再保留需要選擇員工模式的分支；依內容類型與當次授權套用共用流程。
 
-- 先完整讀本檔與當次適用的 [workflow-profiles.md](references/workflow-profiles.md)。其中十項已確認的共用規則直接適用，不再詢問Mandy或Angela；未統一的個人附加流程沿用當次或同批指定，只在確實影響實際處理且未指定時確認，不猜測操作者。
+- 先完整讀本檔與當次適用的 [workflow-profiles.md](references/workflow-profiles.md)，依共用規則與當次授權執行，不再詢問Mandy或Angela。任務缺少的實際資料或FB圖片範圍依當次內容確認，不用人名猜測。
 - 一般文章／裝修專欄：[article-publishing.md](references/article-publishing.md)。
 - 設計作品標題、既有原文保護與明確授權重排：[showcase-layout.md](references/showcase-layout.md)。
 - 表單上架、來源表與公司／建案ACF：[form-publishing.md](references/form-publishing.md)；圖片另讀 [showcase-images.md](references/showcase-images.md)，作品標籤另讀 [showcase-tags.md](references/showcase-tags.md)。
 - 新建社區建案：[construction-publishing.md](references/construction-publishing.md)。
 - 設計師專訪：[designer-interviews.md](references/designer-interviews.md)。
-- Mandy社群草稿：[social-drafts.md](references/social-drafts.md)，不套到網站一般文章。
-- 各情境的參考須完整讀完才進行該情境寫入；不要求載入無關模式或另外安裝Mandy副本。只改技能不代表獲准改網站。
+- Facebook／IG社群草稿：[social-drafts.md](references/social-drafts.md)，不套到網站一般文章。
+- 各情境的參考須完整讀完才進行該情境寫入；不要求載入無關情境或另外安裝員工版副本。只改技能不代表獲准改網站。
 
 ## 技能 Git 協作與變更提醒
 
@@ -165,7 +165,7 @@ description: 維護極簡風1688ggf.com.tw的SEO文章、設計作品表單草�
 - 先從標題、正文、原始貼文、可靠的案例資料或設計公司地址確認位置；沒有明確證據就不要新增區域 Tag。
 - 案例文章最多加 1 個縣市 Tag 與 1 個行政區 Tag，例如 `新北室內設計`＋`中和室內設計`。不要同時加入「北部裝潢」等重複廣域詞。
 - 設計師專訪可依公司實際地址加1個縣市Tag；可接案範圍留在公司服務地區欄位（先核實實際ACF，如base_service_local），不把所有服務縣市掛到文章，不猜測service_region欄位。
-- 一般文章Tag預設3–5個；作品的Mandy欄位標籤與專訪固定標籤為例外，不為減數刪必要詞。加入區域Tag超量時先檢查無關泛用詞，保留明確內容／策展用途。
+- 一般文章Tag預設3–5個；作品的共用欄位型標籤與專訪固定標籤為例外，不為減數刪必要詞。加入區域Tag超量時先檢查無關泛用詞，保留明確內容／策展用途。
 - 寫入前以名稱與 slug 同時搜尋既有 Tag，避免重複。沿用既有的 `台北室內設計`、`新北室內設計`、`桃園室內設計`、`新竹室內設計`、`台中室內設計`、`台南室內設計`、`高雄室內設計`，不要為了英文 slug 重建同名 Tag 或擅改既有 slug。
 - 行政區 Tag 不存在但文章確有需求時，使用 `orca-wp add-tag` 建立：名稱統一為 `行政區＋室內設計`，slug 使用小寫英文地名加 `-interior-design`，description 說明收錄該區案例、作品及裝修知識。建立後立刻回讀 ID、名稱、slug 與 description。
 - 目前已建立：`中和室內設計`（`zhonghe-interior-design`）、`新店室內設計`（`xindian-interior-design`）、`汐止室內設計`（`xizhi-interior-design`）。其他行政區按文章實際需要新增，不預先建立空標籤頁。
@@ -262,9 +262,9 @@ body.single .elementor-widget-theme-post-content > .elementor-widget-container
 - 僅一套可見FAQ，details與FAQPage一致；其他有效schema保留。
 - excerpt、description、OG／Twitter描述忠於正文；沒有未授權新增延伸閱讀。新增站內串聯文字與目標URL逐項回報。
 - 分類／標籤用正確taxonomy與實際ID；一般文章主題1個、必要2個，Tag3–5；作品／專訪固定詞例外。區域有證據，不猜地點。
-- 新表單作品公司／建案關聯、媒體順序、模式格式、五個焦點詞及初始顯示基數回讀；d只代表草稿與本次媒體已完成後台核對，不代表公開。
+- 新表單作品公司／建案關聯、媒體順序、共用格式、五個焦點詞及初始顯示基數回讀；d只代表草稿與本次媒體已完成後台核對，不代表公開。
 - 既有作品只改標題時，排除heading後raw不變；授權重排則逐項比對問答、媒體ID／數量、href、原文及有值資訊，只有允許的結構差異。
 - 正文CSS5238、目錄CSS31485、卡片輪播snippet43各自管理，不複製或互相覆蓋；共用變更抽查一般文章、相關CPT及首頁排除範圍。
 - 作品卡片依正文首次出現順序、不額外插封面、同圖一次；保留原有輪播與瀏覽數元件，桌機／手機無溢位。
-- 區分後台回讀、快取清除及實際前台證據。公開內容驗HTTP200與最新版本；草稿不為驗收發布。不直接操控電腦、應用程式或瀏覽器；Mandy一般文章分數／表格視覺依既有使用者確認約定，不聲稱代驗。
+- 區分後台回讀、快取清除及實際前台證據。公開內容驗HTTP200與最新版本；草稿不為驗收發布。不直接操控電腦、應用程式或瀏覽器；一般文章排程前的實際分數及桌機／手機表格預覽由使用者確認，不反覆追問、不聲稱代驗。
 - 專案交付物放output/<站台>/<YYYYMMDD>-<任務>/；備份、下載與回讀放tmp/<站台>/。本機專案AGENTS.md優先，不寫/tmp或專案根目錄。

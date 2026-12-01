@@ -2,12 +2,12 @@
 
 極簡風居家裝潢平台的共用工作規則，供同仁透過支援技能的AI助理執行文章SEO、作品草稿上架、設計師專訪、公司與建案關聯，以及Elementor共用元件維護。
 
-本技能整合 **Mandy／Angella** 兩種工作模式：共用規則統一，個人流程差異保留。這是技能文件，不是WordPress外掛，也不會自行發布文章或在背景同步Git。
+本技能整合 **Mandy／Angela** 工作規則：使用者已逐項確認十項共同採用方式，不再依操作者切換；未列出的個人附加流程保留原適用範圍。這是技能文件，不是WordPress外掛，也不會自行發布文章或在背景同步Git。
 
 - GitHub：[orcabiz-seo/1688ggf-seo](https://github.com/orcabiz-seo/1688ggf-seo)
 - 共用主分支：`main`
 - AI執行規則：[SKILL.md](SKILL.md)
-- 模式差異：[workflow-profiles.md](references/workflow-profiles.md)
+- 已確認的共用規則與個人附加流程：[workflow-profiles.md](references/workflow-profiles.md)
 - Git協作規則：[git-collaboration.md](references/git-collaboration.md)
 
 ## 第一次安裝
@@ -34,14 +34,14 @@ git clone git@github.com:orcabiz-seo/1688ggf-seo.git ~/.claude/skills/1688ggf-se
 
 ## 怎麼使用
 
-指定任務時順便說明Mandy或Angella模式，例如：
+建案、初始顯示基數、圖片與指定列回填等十項直接依已確認的共用規則執行；如需未統一的個人附加流程，可在任務中指定，例如：
 
 ```text
 依 Mandy 上稿規則，將試算表第 X 列作品建立為後台草稿，圖片用附件 ZIP。
 ```
 
 ```text
-依 Angella 模式，將試算表第 X 列作品建立草稿；內文改用以下內容：……
+依 Angela 模式，將試算表第 X 列作品建立草稿；內文改用以下內容：……
 ```
 
 ```text
@@ -52,9 +52,9 @@ git clone git@github.com:orcabiz-seo/1688ggf-seo.git ~/.claude/skills/1688ggf-se
 只修正這篇設計師專訪重複的 FAQ，其他內容與公司卡不要動：〈文章網址〉
 ```
 
-沒有指定模式時，助理只在確實遇到差異欄位前詢問；同一批已確認的模式會沿用。請不要用同仁姓名、電腦帳號或ZIP時間猜測規則優先順序。
+已統一的十項不再詢問模式；同一批已指定的個人附加流程會沿用，未列出的偏好不自動擴張。不要用同仁姓名、電腦帳號或ZIP時間猜測規則優先順序。
 
-主要差異包含建案標題／摘要、初始顯示基數、空間圖片動線與直圖分組，完整對照以[工作模式](references/workflow-profiles.md)為準。
+共用規則採用來源：Mandy＝建案摘要、新草稿初始顯示基數、住宅圖片動線、同空間直圖、無建案關聯但來源有名稱、電腦控制；Angela＝建案標題、建案正文缺值、平配圖、試算表I欄回填。完整內容以[工作規則](references/workflow-profiles.md)為準。
 
 ## 重要界線
 
@@ -136,7 +136,7 @@ git pull --ff-only
 | 工作 | 文件 |
 |---|---|
 | 共用規則與任務路由 | [SKILL.md](SKILL.md) |
-| Mandy／Angella差異 | [工作模式](references/workflow-profiles.md) |
+| 已確認的共用規則與個人附加流程 | [工作規則](references/workflow-profiles.md) |
 | 一般文章及封面 | [文章上稿](references/article-publishing.md) |
 | 表單、公司與建案關聯 | [表單上稿](references/form-publishing.md) |
 | 作品原文與標題保護 | [作品版面](references/showcase-layout.md) |
@@ -145,4 +145,4 @@ git pull --ff-only
 | 設計師專訪 | [專訪流程](references/designer-interviews.md) |
 | 技能commit／push提醒 | [Git協作](references/git-collaboration.md) |
 
-維護規則時修改對應文件、保留仍適用的另一模式規範，並檢查本地參考連結。可請具備skill-creator的助理執行技能格式驗證；格式驗證不等於WordPress前台、SEO分數或實際上稿流程已驗證。
+維護規則時修改對應文件，保留已確認的共用規則與未統一的個人附加流程，並檢查本地參考連結。可請具備skill-creator的助理執行技能格式驗證；格式驗證不等於WordPress前台、SEO分數或實際上稿流程已驗證。

@@ -64,7 +64,7 @@ body.single .elementor-widget-theme-post-content > .elementor-widget-container
 
 - 新增與優化文章時，表頭th與儲存格td的實際字級須與同篇一般段落一致；桌機與手機各自對照，不固定16或18px，也不放大到超過正文。
 - 查figure、table與儲存格的繼承來源，優先繼承正文字級；不縮字塞欄。保留內容、欄列、配色、表頭粗體及必要的容器橫向捲動，頁面本身不能水平溢位。
-- 用可用的樣式量測工具比對一般段落、th、td的font-size，不能只看font-size:inherit字樣；單篇任務限該篇，不擅改全站CSS。Mandy模式不直接操控電腦，一般文章實際表格預覽依使用者確認約定，不能宣稱已代驗。
+- 用可用的樣式量測工具比對一般段落、th、td的font-size，不能只看font-size:inherit字樣；單篇任務限該篇，不擅改全站CSS。依共用規則不直接操控電腦；Mandy一般文章實際表格預覽維持既有使用者確認約定，不能宣稱已代驗。
 
 ### Blockquote
 

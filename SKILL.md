@@ -1,15 +1,15 @@
 ---
 name: 1688ggf-seo
-description: 維護極簡風1688ggf.com.tw的SEO文章、設計作品表單草稿、公司與建案關聯、設計師專訪及Elementor共用樣式。支援Mandy／Angella上稿模式、H2/H3、FAQ/schema、區域標籤、Rank Math欄位保護、圖片圖庫、作品卡片輪播、瀏覽數及本技能Git同步提醒。
+description: 維護極簡風1688ggf.com.tw的SEO文章、設計作品表單草稿、公司與建案關聯、設計師專訪及Elementor共用樣式。整合Mandy／Angela共用規則與個人附加流程、H2/H3、FAQ/schema、區域標籤、Rank Math欄位保護、圖片圖庫、作品卡片輪播、瀏覽數及本技能Git同步提醒。
 ---
 
 # 1688ggf SEO
 
 ## 工作模式與讀取入口
 
-本技能合併本機基底、Mandy與Angella兩份員工版，2026-12-01由使用者確認保留兩種模式，共用規則只維護一份。
+本技能合併本機基底、Mandy與Angela兩份員工版。2026-12-01使用者逐項確認十項共用規則：六項採Mandy、四項採Angela，不再依操作者切換；未列出的個人附加流程保留原適用範圍。
 
-- 先完整讀本檔；涉及模式差異先讀 [workflow-profiles.md](references/workflow-profiles.md)。當次或同批已指定模式即沿用；未指定且要寫入衝突欄位時才詢問，不猜測操作者。
+- 先完整讀本檔與當次適用的 [workflow-profiles.md](references/workflow-profiles.md)。其中十項已確認的共用規則直接適用，不再詢問Mandy或Angela；未統一的個人附加流程沿用當次或同批指定，只在確實影響實際處理且未指定時確認，不猜測操作者。
 - 一般文章／裝修專欄：[article-publishing.md](references/article-publishing.md)。
 - 設計作品標題、既有原文保護與明確授權重排：[showcase-layout.md](references/showcase-layout.md)。
 - 表單上架、來源表與公司／建案ACF：[form-publishing.md](references/form-publishing.md)；圖片另讀 [showcase-images.md](references/showcase-images.md)，作品標籤另讀 [showcase-tags.md](references/showcase-tags.md)。
@@ -103,7 +103,7 @@ description: 維護極簡風1688ggf.com.tw的SEO文章、設計作品表單草�
 - 既有作品一般優化只改WordPress標題及H2/H3；排除heading後raw必須不變。FAQ／圖片／版面變更需當次明確包含該範圍，完整規則見 [showcase-layout.md](references/showcase-layout.md)。
 - 新作品及必要新公司／建案只建draft，人工驗證發布；不得自動publish／future。先提示預計沿用／建立的公司與建案，再核對ID／來源，不能只建作品留空關聯。
 - 新上稿採SEO導讀H2→原文→單一FAQ→作品資訊→空間圖片→CTA。作品資訊單一paragraph以br分行；不顯示會員編號或未知價格。原始設計理念保留，禁止未授權重寫。
-- 作品封面沿同一附件設精選圖並置於「空間圖片」正下方一次，sc_photos與正文圖片順序一致；橫圖滿列，直圖依模式二／三張並排，不跨空間或實際合成圖。
+- 作品封面沿同一附件設精選圖並置於「空間圖片」正下方一次，sc_photos與正文圖片順序一致；橫圖滿列，直圖依共用規則二／三張並排，不跨空間或實際合成圖。
 - 公司／建案識別、欄位映射、指定列I欄d狀態與回讀條件依 [form-publishing.md](references/form-publishing.md)。文章與本次要求媒體／必要關聯完成後台核對才標d，缺件不新增完成標記；v／x不自動覆寫。
 
 ## 設計作品分類規則
@@ -229,7 +229,7 @@ body.single .elementor-widget-theme-post-content > .elementor-widget-container
 
 ## 上架時的初始瀏覽次數
 
-- 初始顯示基數依 [工作模式](references/workflow-profiles.md)：Mandy1001–1999，Angella1100–5000，各有適用範圍。每篇一次、重試沿用，不冒稱真實瀏覽、不覆寫累積數；無法確定模式先問，不隨機挑一套。
+- 所有CPT新草稿的初始顯示基數統一採Mandy規則：1001–1999，含兩端，詳見 [共用工作規則](references/workflow-profiles.md)。每篇一次、重試沿用，既有合規值保留；不冒稱真實瀏覽、不覆寫累積數或批次回溯。工具不支援時回報，不自行擴大設定；不再詢問模式。
 
 ## 共用閱讀目錄與新增 Single 範本
 
@@ -266,5 +266,5 @@ body.single .elementor-widget-theme-post-content > .elementor-widget-container
 - 既有作品只改標題時，排除heading後raw不變；授權重排則逐項比對問答、媒體ID／數量、href、原文及有值資訊，只有允許的結構差異。
 - 正文CSS5238、目錄CSS31485、卡片輪播snippet43各自管理，不複製或互相覆蓋；共用變更抽查一般文章、相關CPT及首頁排除範圍。
 - 作品卡片依正文首次出現順序、不額外插封面、同圖一次；保留原有輪播與瀏覽數元件，桌機／手機無溢位。
-- 區分後台回讀、快取清除及實際前台證據。公開內容驗HTTP200與最新版本；草稿不為驗收發布。Mandy不操作電腦，一般文章分數／表格視覺依使用者確認約定，不聲稱代驗。
+- 區分後台回讀、快取清除及實際前台證據。公開內容驗HTTP200與最新版本；草稿不為驗收發布。不直接操控電腦、應用程式或瀏覽器；Mandy一般文章分數／表格視覺依既有使用者確認約定，不聲稱代驗。
 - 專案交付物放output/<站台>/<YYYYMMDD>-<任務>/；備份、下載與回讀放tmp/<站台>/。本機專案AGENTS.md優先，不寫/tmp或專案根目錄。

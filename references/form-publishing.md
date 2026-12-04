@@ -2,6 +2,12 @@
 
 先讀 [共用工作規則](workflow-profiles.md) 與 [作品原文保護](showcase-layout.md)；實作圖片再讀 [showcase-images.md](showcase-images.md)。
 
+## 聊天整理作品資訊（2026-12-03）
+
+- 使用者要求把來源資料填入聊天需求格式時，只列有實際值的欄位。空白、「無」或「未提供」整列省略，不保留空標籤、不加缺值說明；「裝修建案」無資料即略過，「裝潢總價」為0亦視為未提供，不顯示「未提供（原資料填0）」或「約0萬」。其他真正缺值的作品資訊欄位同樣處理。
+- 此為聊天作品資訊整理格式，不改變 construction 建案正文固定八列、缺值保留欄名與單位的專用規則。會員編號可依聊天整理需求保留，網站作品正文仍不顯示會員編號。
+- 來源：2026-12-03「提取作品資料/上架」（聊天ID 01a13359-6910-7373-8274-4e2d11ab34e0），使用者更正「資料沒有的就不要顯示」，並舉「裝修建案、裝潢總價」為例。
+
 ## 設計作品表單上架與關聯規則
 
 - 設計作品來源表：`極簡風網站-作品上傳 (回覆)`，完整連結 `https://docs.google.com/spreadsheets/d/1BKpm5lvsosodMB9BCb7Og1JVAVolkti59vBpuqki_iE/edit?gid=858321022#gid=858321022`，spreadsheet ID `1BKpm5lvsosodMB9BCb7Og1JVAVolkti59vBpuqki_iE`。

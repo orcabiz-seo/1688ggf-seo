@@ -238,6 +238,12 @@ body.single .elementor-widget-theme-post-content > .elementor-widget-container
 - 寬桌機左側獨立目錄、較窄桌機側邊開合、手機保留既有入口；公司資訊與 CTA 不因目錄開合而隱藏。不要在正文或側欄再產生第二份目錄。
 - 操作目錄、調整共用樣式或新增帶目錄的 Single 範本前，完整讀取 [reading-toc.md](references/reading-toc.md)，並依 Elementor 共用技能備份、讀回與前台驗證。
 
+## Elementor Loop Item 卡片外框
+
+- 本站新建的 Elementor Loop Item，卡片最外層容器四角統一為 `12px`，桌機與手機相同。優先用 Elementor 容器的原生圓角設定（四角連動、單位 px）；設計公司卡片 `18887` 與建案卡片 `5444` 可作參考。
+- 若封面或輪播貼齊卡片邊緣，在卡片外層使用 `overflow: hidden`，讓圖片沿外框圓角裁切；不另改圖片比例、輪播設定或卡片內容，也不以全站 CSS 覆蓋其他元件。
+- 完成後在實際引用此 Loop Item 的前台頁面，確認桌機與手機的外框皆為 `12px`、圖片不超出圓角；若仍載入舊樣式，只重建該範本 CSS，並精準清除受影響網址的快取。此規則不授權批次修改既有範本。
+
 ## 設計作品卡片輪播
 
 - 新增、修改或排查 `showcase` 作品卡片輪播時，完整讀取 [showcase-card-gallery.md](references/showcase-card-gallery.md)。

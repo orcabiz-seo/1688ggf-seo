@@ -244,6 +244,13 @@ body.single .elementor-widget-theme-post-content > .elementor-widget-container
 - 若封面或輪播貼齊卡片邊緣，在卡片外層使用 `overflow: hidden`，讓圖片沿外框圓角裁切；不另改圖片比例、輪播設定或卡片內容，也不以全站 CSS 覆蓋其他元件。
 - 完成後在實際引用此 Loop Item 的前台頁面，確認桌機與手機的外框皆為 `12px`、圖片不超出圓角；若仍載入舊樣式，只重建該範本 CSS，並精準清除受影響網址的快取。此規則不授權批次修改既有範本。
 
+## Elementor Loop Item 卡片圖庫｜預設手動
+
+- 本站新增的 Elementor Loop Item 如有卡片內圖片輪播，一律預設關閉自動換圖：載入時停在第一張，只在使用者操作時切換；手動切換、滑鼠移出或移開焦點後也不啟動自動播放。
+- 多圖保留上一張／下一張箭頭、分頁圓點及手機左右滑動；只有一張圖時不顯示不必要的輪播控制。優先在卡片的原生輪播設定或實際使用的共用短代碼中停用 autoplay，不用全站覆寫。
+- 此規則只管卡片內照片，包含首頁引用的 Loop Item 卡片；不改整排卡片的外層 Loop Carousel、首頁 Banner 或內頁相簿，也不授權批次修改既有範本。
+- 在實際引用頁驗證桌機和手機：閒置不換圖，箭頭、圓點與手機滑動能切換，放開後停在選定圖片；抽查首頁 Banner、內頁相簿維持原設定。
+
 ## 設計作品卡片輪播
 
 - 新增、修改或排查 `showcase` 作品卡片輪播時，完整讀取 [showcase-card-gallery.md](references/showcase-card-gallery.md)。

@@ -14,6 +14,7 @@ description: 維護極簡風1688ggf.com.tw的SEO文章、設計作品表單草�
 - 設計作品標題、既有原文保護與明確授權重排：[showcase-layout.md](references/showcase-layout.md)。
 - 表單上架、來源表與公司／建案ACF：[form-publishing.md](references/form-publishing.md)；圖片另讀 [showcase-images.md](references/showcase-images.md)，作品標籤另讀 [showcase-tags.md](references/showcase-tags.md)。
 - 新建社區建案：[construction-publishing.md](references/construction-publishing.md)。
+- 維護建案列表「本週熱門」的排序、縣市／重劃區篩選或 GSC 排程時，先完整讀取 [construction-weekly-popular.md](references/construction-weekly-popular.md)。
 - 設計師專訪：[designer-interviews.md](references/designer-interviews.md)。
 - Facebook／IG社群草稿：[social-drafts.md](references/social-drafts.md)，不套到網站一般文章。
 - 各情境的參考須完整讀完才進行該情境寫入；不要求載入無關情境或另外安裝員工版副本。只改技能不代表獲准改網站。
